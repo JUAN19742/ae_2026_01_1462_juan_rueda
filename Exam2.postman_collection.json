@@ -1,0 +1,191 @@
+{
+  "info": {
+    "_postman_id": "844c6dbf-faa4-47c3-abc6-172d0053120a",
+    "name": "Exam2",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "55055810"
+  },
+  "item": [
+    {
+      "name": "Gest Spaces (No Token)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/spaces/available",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "spaces",
+            "available"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Registrar entrada(Con Token)",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJraWQiOiJqMldPV1dNeGpuZzFWRGtwcW5lOUJ1aWtyd2ZiSGptdVJaOUhyNVNlL2g4PSIsImFsZyI6IlJTMjU2In0.eyJzdWIiOiIyNGY4ZjQ1OC00MGExLTcwNDctM2NkMC1kZTJmM2FlOTY2YTEiLCJpc3MiOiJodHRwczovL2NvZ25pdG8taWRwLnVzLWVhc3QtMS5hbWF6b25hd3MuY29tL3VzLWVhc3QtMV95endOQUxJMkEiLCJ2ZXJzaW9uIjoyLCJjbGllbnRfaWQiOiIzZ3Yyb3FlNG5pa28zczQ3c3JuMWtpdHNrNiIsIm9yaWdpbl9qdGkiOiJkYWIxNzM0NS01NDEzLTQwNzItYmJkOS00MTExMTU4ZWVlNTMiLCJldmVudF9pZCI6ImRhYWJlZmE0LTg5ZjYtNDIxZi1iMjkxLWVmMjdkNTFiMDc0MiIsInRva2VuX3VzZSI6ImFjY2VzcyIsInNjb3BlIjoicGhvbmUgb3BlbmlkIGVtYWlsIiwiYXV0aF90aW1lIjoxNzgzMTc1MzM4LCJleHAiOjE3ODMxNzg5MzgsImlhdCI6MTc4MzE3NTMzOCwianRpIjoiMTNkYjhiNDctMTIxNi00ZmIzLTg3YmQtODE0MDQxYTE1ZWU3IiwidXNlcm5hbWUiOiIyNGY4ZjQ1OC00MGExLTcwNDctM2NkMC1kZTJmM2FlOTY2YTEifQ.l0iG5w0kprSNvKnppC6VYSlSGFVst1mjM6iZwA1upoOAMsl4_4WdHIOwT8zq8xay492_5VDMzqpuSPu4yaqGKt7aBDHzUkEJUcOLnMN7TL3A9wvD0Mai9cfZilUv0qJDecU8BeFSRS-5HcO2zryg1es2G3uQucAnMK_0JoESWKOVavbgDPHAs-s60st7kU6PBldJyu7LMBY4Kk5DBFTFwJ9bXAIL2j7ZFPLT_vATXP9xADq4nktwKi2ozz0tYSfBeYObkfnF9VzWtQblMe9GIpNV3OyKiZTAUoH3_yUZ4e_uVSCZvRA1QcnVM_rr_mcJbH4atmyTig9I1EAxYk_dsw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"licensePlate\": \"ABC-123\",\r\n  \"spaceId\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/tickets/entry",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "tickets",
+            "entry"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "code",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Registrar salida",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJraWQiOiJqMldPV1dNeGpuZzFWRGtwcW5lOUJ1aWtyd2ZiSGptdVJaOUhyNVNlL2g4PSIsImFsZyI6IlJTMjU2In0.eyJzdWIiOiIyNGY4ZjQ1OC00MGExLTcwNDctM2NkMC1kZTJmM2FlOTY2YTEiLCJpc3MiOiJodHRwczovL2NvZ25pdG8taWRwLnVzLWVhc3QtMS5hbWF6b25hd3MuY29tL3VzLWVhc3QtMV95endOQUxJMkEiLCJ2ZXJzaW9uIjoyLCJjbGllbnRfaWQiOiIzZ3Yyb3FlNG5pa28zczQ3c3JuMWtpdHNrNiIsIm9yaWdpbl9qdGkiOiJkYWIxNzM0NS01NDEzLTQwNzItYmJkOS00MTExMTU4ZWVlNTMiLCJldmVudF9pZCI6ImRhYWJlZmE0LTg5ZjYtNDIxZi1iMjkxLWVmMjdkNTFiMDc0MiIsInRva2VuX3VzZSI6ImFjY2VzcyIsInNjb3BlIjoicGhvbmUgb3BlbmlkIGVtYWlsIiwiYXV0aF90aW1lIjoxNzgzMTc1MzM4LCJleHAiOjE3ODMxNzg5MzgsImlhdCI6MTc4MzE3NTMzOCwianRpIjoiMTNkYjhiNDctMTIxNi00ZmIzLTg3YmQtODE0MDQxYTE1ZWU3IiwidXNlcm5hbWUiOiIyNGY4ZjQ1OC00MGExLTcwNDctM2NkMC1kZTJmM2FlOTY2YTEifQ.l0iG5w0kprSNvKnppC6VYSlSGFVst1mjM6iZwA1upoOAMsl4_4WdHIOwT8zq8xay492_5VDMzqpuSPu4yaqGKt7aBDHzUkEJUcOLnMN7TL3A9wvD0Mai9cfZilUv0qJDecU8BeFSRS-5HcO2zryg1es2G3uQucAnMK_0JoESWKOVavbgDPHAs-s60st7kU6PBldJyu7LMBY4Kk5DBFTFwJ9bXAIL2j7ZFPLT_vATXP9xADq4nktwKi2ozz0tYSfBeYObkfnF9VzWtQblMe9GIpNV3OyKiZTAUoH3_yUZ4e_uVSCZvRA1QcnVM_rr_mcJbH4atmyTig9I1EAxYk_dsw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/tickets/1/exit",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "tickets",
+            "1",
+            "exit"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Error 404 (Prueba)",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJraWQiOiJqMldPV1dNeGpuZzFWRGtwcW5lOUJ1aWtyd2ZiSGptdVJaOUhyNVNlL2g4PSIsImFsZyI6IlJTMjU2In0.eyJzdWIiOiIyNGY4ZjQ1OC00MGExLTcwNDctM2NkMC1kZTJmM2FlOTY2YTEiLCJpc3MiOiJodHRwczovL2NvZ25pdG8taWRwLnVzLWVhc3QtMS5hbWF6b25hd3MuY29tL3VzLWVhc3QtMV95endOQUxJMkEiLCJ2ZXJzaW9uIjoyLCJjbGllbnRfaWQiOiIzZ3Yyb3FlNG5pa28zczQ3c3JuMWtpdHNrNiIsIm9yaWdpbl9qdGkiOiJkYWIxNzM0NS01NDEzLTQwNzItYmJkOS00MTExMTU4ZWVlNTMiLCJldmVudF9pZCI6ImRhYWJlZmE0LTg5ZjYtNDIxZi1iMjkxLWVmMjdkNTFiMDc0MiIsInRva2VuX3VzZSI6ImFjY2VzcyIsInNjb3BlIjoicGhvbmUgb3BlbmlkIGVtYWlsIiwiYXV0aF90aW1lIjoxNzgzMTc1MzM4LCJleHAiOjE3ODMxNzg5MzgsImlhdCI6MTc4MzE3NTMzOCwianRpIjoiMTNkYjhiNDctMTIxNi00ZmIzLTg3YmQtODE0MDQxYTE1ZWU3IiwidXNlcm5hbWUiOiIyNGY4ZjQ1OC00MGExLTcwNDctM2NkMC1kZTJmM2FlOTY2YTEifQ.l0iG5w0kprSNvKnppC6VYSlSGFVst1mjM6iZwA1upoOAMsl4_4WdHIOwT8zq8xay492_5VDMzqpuSPu4yaqGKt7aBDHzUkEJUcOLnMN7TL3A9wvD0Mai9cfZilUv0qJDecU8BeFSRS-5HcO2zryg1es2G3uQucAnMK_0JoESWKOVavbgDPHAs-s60st7kU6PBldJyu7LMBY4Kk5DBFTFwJ9bXAIL2j7ZFPLT_vATXP9xADq4nktwKi2ozz0tYSfBeYObkfnF9VzWtQblMe9GIpNV3OyKiZTAUoH3_yUZ4e_uVSCZvRA1QcnVM_rr_mcJbH4atmyTig9I1EAxYk_dsw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"licensePlate\": \"XYZ-999\",\r\n  \"spaceId\": 999\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/tickets/entry",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "tickets",
+            "entry"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Error 409(Prueba)",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJraWQiOiJqMldPV1dNeGpuZzFWRGtwcW5lOUJ1aWtyd2ZiSGptdVJaOUhyNVNlL2g4PSIsImFsZyI6IlJTMjU2In0.eyJzdWIiOiIyNGY4ZjQ1OC00MGExLTcwNDctM2NkMC1kZTJmM2FlOTY2YTEiLCJpc3MiOiJodHRwczovL2NvZ25pdG8taWRwLnVzLWVhc3QtMS5hbWF6b25hd3MuY29tL3VzLWVhc3QtMV95endOQUxJMkEiLCJ2ZXJzaW9uIjoyLCJjbGllbnRfaWQiOiIzZ3Yyb3FlNG5pa28zczQ3c3JuMWtpdHNrNiIsIm9yaWdpbl9qdGkiOiJkYWIxNzM0NS01NDEzLTQwNzItYmJkOS00MTExMTU4ZWVlNTMiLCJldmVudF9pZCI6ImRhYWJlZmE0LTg5ZjYtNDIxZi1iMjkxLWVmMjdkNTFiMDc0MiIsInRva2VuX3VzZSI6ImFjY2VzcyIsInNjb3BlIjoicGhvbmUgb3BlbmlkIGVtYWlsIiwiYXV0aF90aW1lIjoxNzgzMTc1MzM4LCJleHAiOjE3ODMxNzg5MzgsImlhdCI6MTc4MzE3NTMzOCwianRpIjoiMTNkYjhiNDctMTIxNi00ZmIzLTg3YmQtODE0MDQxYTE1ZWU3IiwidXNlcm5hbWUiOiIyNGY4ZjQ1OC00MGExLTcwNDctM2NkMC1kZTJmM2FlOTY2YTEifQ.l0iG5w0kprSNvKnppC6VYSlSGFVst1mjM6iZwA1upoOAMsl4_4WdHIOwT8zq8xay492_5VDMzqpuSPu4yaqGKt7aBDHzUkEJUcOLnMN7TL3A9wvD0Mai9cfZilUv0qJDecU8BeFSRS-5HcO2zryg1es2G3uQucAnMK_0JoESWKOVavbgDPHAs-s60st7kU6PBldJyu7LMBY4Kk5DBFTFwJ9bXAIL2j7ZFPLT_vATXP9xADq4nktwKi2ozz0tYSfBeYObkfnF9VzWtQblMe9GIpNV3OyKiZTAUoH3_yUZ4e_uVSCZvRA1QcnVM_rr_mcJbH4atmyTig9I1EAxYk_dsw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"licensePlate\": \"XYZ-999\",\r\n  \"spaceId\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/tickets/entry",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "tickets",
+            "entry"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
